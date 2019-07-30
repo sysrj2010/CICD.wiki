@@ -3,7 +3,7 @@
 2、CentOS7.6系统；
 
 二、修改CentOS
-1、升级CentOS7.6内核至5.1版本（[CentOS升级内核](https://github.com/sysrj2010/CICD/wiki/CentOS7.6%E5%8D%87%E7%BA%A7%E5%86%85%E6%A0%B8%EF%BC%88%E7%BD%91%E6%96%87%E6%94%B6%E9%9B%86%EF%BC%89)）
+1、升级CentOS7.6内核至5.1版本（[CentOS升级内核](https://github.com/sysrj2010/CICD/wiki/CentOS7.6%E5%8D%87%E7%BA%A7%E5%86%85%E6%A0%B8%EF%BC%88%E7%BD%91%E6%96%87%E6%94%B6%E9%9B%86%EF%BC%89)
 
 2、修改测试机静态IP地址：vi /etc/sysconfig/network-scripts/ifcfg-ens33(网卡配置文件)
 --------------------------
