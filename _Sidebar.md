@@ -1,7 +1,5 @@
 # Docker篇
-* [Docker安装](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+* [Docker安装](https://github.com/sysrj2010/CICD/wiki/Docker%E5%AE%89%E8%A3%85)
 * [Docker更换国内源](http://onevcat.github.io/Kingfisher/)
 * [Docker基本使用](http://onevcat.github.io/Kingfisher/)
 # GitLab篇
