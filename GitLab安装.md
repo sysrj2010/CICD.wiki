@@ -64,4 +64,10 @@ Then, you can start your GitLab instance by running the following command:
 
 修改    vi /etc/gitlab/gitlab.rb  ==>   external_url="本机IP地址"
 
+重新配置：
+
+sudo gitlab-ctl reconfigure
+
+重新启动
+sudo gitlab-ctl restart
 
