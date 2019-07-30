@@ -60,6 +60,7 @@ Transaction check error:
 
 $ sudo yum erase docker-common-2:1.12.6-68.gitec8512b.el7.centos.x86_64
 
+![](https://images2017.cnblogs.com/blog/1107037/201801/1107037-20180128103145287-536100760.png)
 
 3、再次安装docker
 
