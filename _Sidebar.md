@@ -2,8 +2,8 @@
 * [CentOS升级内核](https://github.com/sysrj2010/CICD/wiki/CentOS7.6%E5%8D%87%E7%BA%A7%E5%86%85%E6%A0%B8%EF%BC%88%E7%BD%91%E6%96%87%E6%94%B6%E9%9B%86%EF%BC%89)
 # Docker篇
 * [Docker安装](https://github.com/sysrj2010/CICD/wiki/Docker%E5%AE%89%E8%A3%85)
-* [Docker更换国内源](http://onevcat.github.io/Kingfisher/)
-* [Docker基本使用](http://onevcat.github.io/Kingfisher/)
+* [Docker更换国内源](https://github.com/sysrj2010/CICD/wiki/Docker%E6%9B%B4%E6%8D%A2%E6%BA%90)
+* [Docker基本使用](https://github.com/sysrj2010/CICD/wiki/Docker%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8)
 # GitLab篇
 * [GitLab安装](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 * [GitLab使用](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
