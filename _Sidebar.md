@@ -5,5 +5,5 @@
 * [Docker更换国内源](https://github.com/sysrj2010/CICD/wiki/Docker%E6%9B%B4%E6%8D%A2%E6%BA%90)
 * [Docker基本使用](https://github.com/sysrj2010/CICD/wiki/Docker%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8)
 # GitLab篇
-* [GitLab安装](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [GitLab使用](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [GitLab安装](https://github.com/sysrj2010/CICD/wiki/GitLab%E5%AE%89%E8%A3%85)
+* [GitLab使用](https://github.com/sysrj2010/CICD/wiki/Gitlab%E4%BD%BF%E7%94%A8)
