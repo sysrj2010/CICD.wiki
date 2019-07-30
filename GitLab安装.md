@@ -1,29 +1,47 @@
 CentOS：
+
 新建 /etc/yum.repos.d/gitlab-ce.repo，内容为
 
 [gitlab-ce]
+
 name=Gitlab CE Repository
+
 baseurl=https://mirrors.tuna.tsinghua.edu.cn/gitlab-ce/yum/el$releasever/
+
 gpgcheck=0
+
 enabled=1
+
 再执行
 
 sudo yum makecache
+
 sudo yum install gitlab-ce
 
 安装成功如下图
 
        *.                  *.
+
       ***                 ***
+
      *****               *****
+
     .******             *******
+
     ********            ********
+
    ,,,,,,,,,***********,,,,,,,,,
+
   ,,,,,,,,,,,*********,,,,,,,,,,,
+
   .,,,,,,,,,,,*******,,,,,,,,,,,,
+
       ,,,,,,,,,*****,,,,,,,,,.
+
          ,,,,,,,****,,,,,,
+
             .,,,***,,,,
+
                 ,*,.
 
 
