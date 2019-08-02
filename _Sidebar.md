@@ -7,3 +7,6 @@
 # GitLab篇
 * [GitLab安装](https://github.com/sysrj2010/CICD/wiki/GitLab%E5%AE%89%E8%A3%85)
 * [GitLab使用](https://github.com/sysrj2010/CICD/wiki/Gitlab%E4%BD%BF%E7%94%A8)
+# Jenkins安装篇
+* [Jenkins安装](https://github.com/sysrj2010/CICD/wiki/Jenkins%E5%AE%89%E8%A3%85)
+
