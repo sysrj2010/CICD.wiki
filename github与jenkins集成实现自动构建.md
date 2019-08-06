@@ -31,4 +31,4 @@
 
 1、Error 403 No valid crumb was included in the request：参考https://blog.csdn.net/weixin_37417954/article/details/83182962，取消jenkins地跨域访问限制；
 
-2、
+2、403 anonymous is missing the Job/Build permission：参考 https://blog.csdn.net/u011662047/article/details/80525503   系统管理 -> 系统设置 -> 去掉 Enable authentication for ‘/project’ end-point 
