@@ -29,6 +29,8 @@
 
 错误结果：
 
-1、Error 403 No valid crumb was included in the request：参考https://blog.csdn.net/weixin_37417954/article/details/83182962，取消jenkins地跨域访问限制；
+1、Url is blocked: Requests to the local network are not allowed：参考https://www.wandouip.com/t5i99628/  在gitlab中允许本地访问
 
-2、403 anonymous is missing the Job/Build permission：参考 https://blog.csdn.net/u011662047/article/details/80525503   系统管理 -> 系统设置 -> 去掉 Enable authentication for ‘/project’ end-point 
+2、Error 403 No valid crumb was included in the request：参考https://blog.csdn.net/weixin_37417954/article/details/83182962，在jenkins中取消jenkins地跨域访问限制；
+
+3、403 anonymous is missing the Job/Build permission：参考 https://blog.csdn.net/u011662047/article/details/80525503   在jenkins中 系统管理 -> 系统设置 -> 去掉 Enable authentication for ‘/project’ end-point 
