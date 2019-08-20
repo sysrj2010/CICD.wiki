@@ -22,3 +22,7 @@
 
     6、修改data/pg_hba.conf 最后一行增加：host all all 0.0.0.0/0 md5(允许外部连接)
      
+ 六、配置linux环境以启动sonarqube
+     1、修改连接数：vi /etc/security/limits.conf
+     2、以sonarqube身份启动sonar
+           
