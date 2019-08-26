@@ -7,11 +7,10 @@
 # GitLab篇
 * [GitLab安装](https://github.com/sysrj2010/CICD/wiki/GitLab%E5%AE%89%E8%A3%85)
 * [GitLab使用](https://github.com/sysrj2010/CICD/wiki/Gitlab%E4%BD%BF%E7%94%A8)
-# Jenkins安装篇
-* [Jenkins安装](https://github.com/sysrj2010/CICD/wiki/Jenkins%E5%AE%89%E8%A3%85)
-# Gitlab与Jenkins自动构建
-* [Gitlab与Jenkins自动构建](https://github.com/sysrj2010/CICD/wiki/gitlab%E4%B8%8Ejenkins%E9%9B%86%E6%88%90%E5%AE%9E%E7%8E%B0%E8%87%AA%E5%8A%A8%E6%9E%84%E5%BB%BA)
-# sonarqube使用
+# sonarqube篇
 * [sonarqube的安装与启动](https://github.com/sysrj2010/CICD/wiki/sonarqube%E5%AE%89%E8%A3%85%E5%8F%8A%E4%BD%BF%E7%94%A8)
 * [idea中使用sonarqube](https://github.com/sysrj2010/CICD/wiki/%E5%9C%A8IDEA%E4%B8%AD%E4%BD%BF%E7%94%A8sonarqube)
+# Jenkins篇
+* [Jenkins安装](https://github.com/sysrj2010/CICD/wiki/Jenkins%E5%AE%89%E8%A3%85)
+* [Gitlab与Jenkins自动构建](https://github.com/sysrj2010/CICD/wiki/gitlab%E4%B8%8Ejenkins%E9%9B%86%E6%88%90%E5%AE%9E%E7%8E%B0%E8%87%AA%E5%8A%A8%E6%9E%84%E5%BB%BA)
 
