@@ -13,4 +13,5 @@
 # Jenkins篇
 * [Jenkins安装](https://github.com/sysrj2010/CICD/wiki/Jenkins%E5%AE%89%E8%A3%85)
 * [Gitlab与Jenkins自动构建](https://github.com/sysrj2010/CICD/wiki/gitlab%E4%B8%8Ejenkins%E9%9B%86%E6%88%90%E5%AE%9E%E7%8E%B0%E8%87%AA%E5%8A%A8%E6%9E%84%E5%BB%BA)
+* [Jenkins单元测试及覆盖率](https://github.com/sysrj2010/CICD/wiki/jenkins-sonarqube-testng-jacoco%E5%AE%9E%E7%8E%B0%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95%E5%8F%8A%E4%BB%A3%E7%A0%81%E8%A6%86%E7%9B%96%E7%8E%87%E6%8A%A5%E5%91%8A)
 
