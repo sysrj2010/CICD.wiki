@@ -16,3 +16,4 @@
 * [Jenkins单元测试及覆盖率](https://github.com/sysrj2010/CICD/wiki/jenkins-sonarqube-testng-jacoco%E5%AE%9E%E7%8E%B0%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95%E5%8F%8A%E4%BB%A3%E7%A0%81%E8%A6%86%E7%9B%96%E7%8E%87%E6%8A%A5%E5%91%8A)
 # 数据库篇
 * [Mysql v8 安装](https://github.com/sysrj2010/CICD/wiki/mysql-V8.0.17%E6%95%B0%E6%8D%AE%E5%BA%93%E5%AE%89%E8%A3%85)
+* [PostGresSQL v10 安装](https://github.com/sysrj2010/CICD/wiki/postgresSql-v10-%E5%AE%89%E8%A3%85)
