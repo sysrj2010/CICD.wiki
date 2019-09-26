@@ -26,3 +26,13 @@ bin/pg_ctl -D pg/data -l logs/pg start
 
 如启动出错参考logs/pg的错误提示解决
 
+九、开远程访问：
+
+1、vi postgresql.conf    listen_addresses='*'
+
+2、vi pg_hba.conf
+    
+host all all 127.0.0.1/32 md5行下添加以下配置
+
+host    all    all    0.0.0.0/0    md5
+
