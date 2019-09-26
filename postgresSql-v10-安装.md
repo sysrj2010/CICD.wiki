@@ -34,5 +34,5 @@ bin/pg_ctl -D pg/data -l logs/pg start
     
 host all all 127.0.0.1/32 md5行下添加以下配置
 
-host    all    all    0.0.0.0/0    md5
+host    all    all    0.0.0.0/0    trust
 
